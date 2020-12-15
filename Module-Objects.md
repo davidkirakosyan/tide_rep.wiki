@@ -28,7 +28,7 @@ methods
 
 ## fuctions
 ### create_water
-   <p> Creates N water balls around planet. </p>
-   <p> water ball is a  * PhysicalObject *  sample </p>
+   Creates N water balls around planet.
+   water ball is a  * PhysicalObject *  sample </p>
    Parametrs: *Planet* - a planet around which oceal is created, *density* - density of the liquid, *N* - number of balls to be created
    The function calculates the mass according to water ball's density and radius and uniformly covers the planet with the liquid.
