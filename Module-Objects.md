@@ -25,6 +25,10 @@ methods
    <p> Creates image of the object </p>
    <p> Parameters: none beside the object itself </p>
    <p> Returns: None </p>
+3. ***calculate_orbit_parametrs***
+   <p> Calculate parametrs of object's orbit relatively to center of mass </p>
+   <p> Parametrs: object itself, another object </p>
+   <p> Returns: massive of orbit parameters <\p>
 
 ## fuctions
 ### create_water
